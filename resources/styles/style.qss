@@ -1,0 +1,101 @@
+/* Tổng thể ứng dụng */
+QMainWindow, QWidget {
+    background-color: #121212;
+    color: #E0E0E0;
+    font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Tiêu đề chính */
+QLabel#main_title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #121212;
+}
+
+/* Tab Widget */
+QTabWidget::pane { 
+    border: 1px solid #333; 
+    background-color: #1E1E1E; 
+    border-radius: 10px;
+}
+QTabBar::tab { 
+    background-color: #2D2D2D; 
+    color: #AAA; 
+    padding: 12px 25px; 
+    border-top-left-radius: 8px; 
+    border-top-right-radius: 8px; 
+    margin-right: 5px;
+    font-size: 14px;
+}
+QTabBar::tab:selected { 
+    background-color: #3D3D3D; 
+    color: #00BFFF; 
+    border-bottom: 3px solid #00BFFF; 
+    font-weight: bold;
+}
+
+/* Input Fields */
+QLineEdit {
+    background-color: #252525;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 8px;
+    color: white;
+    font-size: 13px;
+}
+QLineEdit:focus {
+    border: 1px solid #00BFFF;
+}
+
+/* Button chung */
+QPushButton {
+    border-radius: 6px;
+    padding: 8px 15px;
+    font-weight: 500;
+    color: white;
+}
+QPushButton:hover {
+    background-color: #444;
+}
+
+/* Nút chức năng */
+QPushButton#btn_add {
+    background-color: #2E7D32;
+}
+QPushButton#btn_import {
+    background-color: #0078D4;
+}
+QPushButton#btn_delete {
+    background-color: #C62828;
+}
+QPushButton#btn_edit {
+    background-color: #F39C12;
+}
+
+/* Bảng dữ liệu */
+QTableWidget {
+    background-color: #1E1E1E;
+    color: #E0E0E0;
+    gridline-color: #333;
+    border: 1px solid #333;
+    border-radius: 8px;
+    outline: 0;
+}
+QHeaderView::section {
+    background-color: #2D2D2D;
+    color: #BBB;
+    padding: 10px;
+    border: 1px solid #333;
+    font-weight: bold;
+}
+QTableWidget::item {
+    padding: 5px;
+}
+
+/* Card thông tin người */
+QFrame#person_card {
+    background-color: #1E1E1E;
+    border: 1px solid #333;
+    border-radius: 15px;
+}

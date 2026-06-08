@@ -1,0 +1,9 @@
+resources/weights/
+*.onnx
+*.pt
+*.pth
+*.tflite
+*.task
+
+__pycache__/
+*.pyc
